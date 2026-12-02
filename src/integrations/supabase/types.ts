@@ -22,6 +22,7 @@ export type Database = {
           name: string
           sort_order: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           hex: string
@@ -46,6 +47,7 @@ export type Database = {
           trainer_id: string
           workout_count_offset: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -79,6 +81,7 @@ export type Database = {
           id: string
           resistance_level: string
         }
+        ComputedFields: never
         Insert: {
           band_type: string
           client_id: string
@@ -112,6 +115,7 @@ export type Database = {
           id: string
           location_id: string
         }
+        ComputedFields: never
         Insert: {
           client_id: string
           created_at?: string
@@ -149,6 +153,7 @@ export type Database = {
           location_id: string
           name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -182,6 +187,7 @@ export type Database = {
           sort_order: number
           url: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           exercise_id: string
@@ -218,6 +224,7 @@ export type Database = {
           start_date: string
           workout_count_offset: number
         }
+        ComputedFields: never
         Insert: {
           client_id: string
           created_at?: string
@@ -253,6 +260,7 @@ export type Database = {
           id: string
           name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -275,6 +283,7 @@ export type Database = {
           id: string
           name: string
         }
+        ComputedFields: never
         Insert: {
           category?: string | null
           created_at?: string
@@ -300,6 +309,7 @@ export type Database = {
           name: string
           reason: string | null
         }
+        ComputedFields: never
         Insert: {
           client_id: string
           created_at?: string
@@ -340,6 +350,7 @@ export type Database = {
           name: string
           workout_count_mode: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -361,6 +372,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -389,6 +401,7 @@ export type Database = {
           trainer_id: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           client_id?: string | null
@@ -447,6 +460,7 @@ export type Database = {
           share_token: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           canceled_at?: string | null
           client_id: string
@@ -527,6 +541,7 @@ export type Database = {
           weight_unit: string
           workout_id: string
         }
+        ComputedFields: never
         Insert: {
           band_category?: string | null
           band_color?: string | null
