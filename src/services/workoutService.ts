@@ -331,6 +331,7 @@ export class WorkoutService {
         left_weight: exercise.left_weight,
         band_color: exercise.band_color,
         band_type: exercise.band_type,
+        resistance_level: exercise.resistance_level,
         image_url: exercise.image_url,
         // Keep old fields for compatibility
         reps: exercise.reps_count.toString(),

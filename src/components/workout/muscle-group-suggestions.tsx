@@ -108,6 +108,7 @@ export function MuscleGroupSuggestions({
         ...(exercise.type === 'band' && {
           band_color: exercise.band_color,
           band_type: exercise.band_type,
+          resistance_level: exercise.resistance_level,
         }),
         image_url: exercise.image_url || null,
       });
